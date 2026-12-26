@@ -7,8 +7,8 @@ A full-stack personal recipe manager built with the **MERN stack** (MongoDB, Exp
 ![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-47A248?logo=mongodb&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
-**Live demo:** _add your deployed frontend URL here after deploying_
-**API:** _add your deployed backend URL here after deploying_
+**Live demo:** https://recipe-book-five-chi.vercel.app
+**API:** https://recipe-book-9q5k.onrender.com
 
 > 📘 Want the deep dive? See [`PROJECT_EXPLANATION.md`](./PROJECT_EXPLANATION.md) (full setup + every file explained) and [`INTERVIEW_QUESTIONS.md`](./INTERVIEW_QUESTIONS.md) (50 Q&As about this project).
 
