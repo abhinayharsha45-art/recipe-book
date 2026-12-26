@@ -10,8 +10,6 @@ A full-stack personal recipe manager built with the **MERN stack** (MongoDB, Exp
 **Live demo:** https://recipe-book-five-chi.vercel.app
 **API:** https://recipe-book-9q5k.onrender.com
 
-> 📘 Want the deep dive? See [`PROJECT_EXPLANATION.md`](./PROJECT_EXPLANATION.md) (full setup + every file explained) and [`INTERVIEW_QUESTIONS.md`](./INTERVIEW_QUESTIONS.md) (50 Q&As about this project).
-
 ## ✨ Features
 
 - 🔐 Signup / login with JWT-based auth
@@ -80,7 +78,8 @@ Sign up → add a recipe → adjust servings and watch quantities scale → buil
 
 ## ☁️ Deployment
 
-See the **Deployment** section in [`PROJECT_EXPLANATION.md`](./PROJECT_EXPLANATION.md) for the full, step-by-step guide to deploying the backend to **Render** and the frontend to **Vercel**, including every environment variable to set.
+- **Backend** is deployed on **Render** as a Node web service (root directory `backend`, build `npm install`, start `npm start`), with `MONGO_URI`, `JWT_SECRET`, `CLOUDINARY_CLOUD_NAME`, `CLOUDINARY_API_KEY`, `CLOUDINARY_API_SECRET`, and `CLIENT_URL` set as environment variables.
+- **Frontend** is deployed on **Vercel** from the `frontend` directory (auto-detected Vite build), with `VITE_API_URL` pointing at the Render API URL. A `vercel.json` rewrite (`/(.*) → /index.html`) handles client-side routing so direct links to routes like `/signup` resolve correctly.
 
 ## 📄 License
 
