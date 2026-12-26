@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Environment variables (NEVER commit secrets)
+.env
+*/.env
+.env.local
+*/.env.local
+
+# Build output
+frontend/dist/
+backend/dist/
+
+# Logs
+*.log
+backend/error.log
+
+# OS files
+.DS_Store
+*/.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# Misc
+.test-assets/
